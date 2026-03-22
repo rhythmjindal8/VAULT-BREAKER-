@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Vault Breaker</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- BACKGROUND CODE -->
+<div class="bg-code">
+<span>1010</span>
+<span>0110</span>
+<span>1101</span>
+<span>0011</span>
+<span>1011</span>
+<span>0101</span>
+</div>
+
+<!-- TITLE SCREEN -->
+<div id="titleScreen">
+<h1>VAULT BREAKER 🔐</h1>
+<p>Designed by You 😎</p>
+<button onclick="showRules()">Play</button>
+</div>
+
+<!-- RULES SCREEN -->
+<div id="rulesScreen" style="display:none;">
+<h2>Rules</h2>
+<p>• Guess the 4-digit secret code</p>
+<p>• All digits are unique</p>
+<p>• You have 5 attempts</p>
+<p>🟩 = correct digit & position</p>
+<p>🟨 = correct digit, wrong place</p>
+<p>⬛ = wrong digit</p>
+<button onclick="startGame()">Start</button>
+</div>
+
+<!-- GAME SCREEN -->
+<div id="gameScreen" style="display:none;">
+<h2>Enter Code</h2>
+
+<div id="board"></div>
+
+<input type="text" id="guessInput" placeholder="1234">
+<br>
+<button onclick="checkGuess()">Submit</button>
+</div>
+
+<!-- WIN SCREEN -->
+<div id="winScreen" style="display:none;">
+<h2>🎉 You Cracked the Vault!</h2>
+<button onclick="location.reload()">Play Again</button>
+</div>
+
+<!-- LOSE SCREEN -->
+<div id="loseScreen" style="display:none;">
+<h2>💀 Access Denied</h2>
+<p id="correctCode"></p>
+<button onclick="location.reload()">Try Again</button>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
